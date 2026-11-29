@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:31:30.155038Z",
+  "generated_at": "2026-11-29T19:20:44.325382Z",
   "status": "検証運用中",
   "policy_version": 1,
   "snapshot_count": 14,
@@ -9,10 +9,10 @@
     "coverage_percent": {
       "price": 100.0,
       "market_cap": 88.4,
-      "per": 83.9,
+      "per": 84.0,
       "pbr": 88.0,
       "net_cash_ratio": 85.8,
-      "revenue_cagr_3y": 85.9,
+      "revenue_cagr_3y": 85.8,
       "technical_score": 100.0
     },
     "anomalies": []
@@ -21,38 +21,38 @@
     {
       "days": 30,
       "candidates": {
-        "count": 1073,
-        "average_return": -0.012535,
-        "median_return": -0.017391,
-        "gain_30_rate": 0.019571,
-        "loss_20_rate": 0.034483
+        "count": 1192,
+        "average_return": -0.019449,
+        "median_return": -0.020771,
+        "gain_30_rate": 0.019295,
+        "loss_20_rate": 0.044463
       },
       "control": {
-        "count": 1076,
-        "average_return": -0.034406,
-        "median_return": -0.018452,
-        "gain_30_rate": 0.002788,
-        "loss_20_rate": 0.064126
+        "count": 1195,
+        "average_return": -0.038273,
+        "median_return": -0.0203,
+        "gain_30_rate": 0.003347,
+        "loss_20_rate": 0.07364
       },
-      "excess_return": 0.021871
+      "excess_return": 0.018824
     },
     {
       "days": 90,
       "candidates": {
-        "count": 118,
-        "average_return": -0.058526,
-        "median_return": -0.053934,
-        "gain_30_rate": 0.033898,
-        "loss_20_rate": 0.127119
+        "count": 236,
+        "average_return": -0.069822,
+        "median_return": -0.075389,
+        "gain_30_rate": 0.042373,
+        "loss_20_rate": 0.152542
       },
       "control": {
-        "count": 120,
-        "average_return": -0.119242,
-        "median_return": -0.081007,
-        "gain_30_rate": 0.0,
-        "loss_20_rate": 0.183333
+        "count": 238,
+        "average_return": -0.12154,
+        "median_return": -0.089958,
+        "gain_30_rate": 0.004202,
+        "loss_20_rate": 0.226891
       },
-      "excess_return": 0.060716
+      "excess_return": 0.051718
     },
     {
       "days": 180,
@@ -94,19 +94,19 @@
   "score_bands": [
     {
       "label": "70点以上",
-      "count": 87,
-      "average_return": -0.064029,
-      "median_return": -0.056082,
-      "gain_30_rate": 0.034483,
-      "loss_20_rate": 0.149425
+      "count": 172,
+      "average_return": -0.073516,
+      "median_return": -0.076596,
+      "gain_30_rate": 0.046512,
+      "loss_20_rate": 0.156977
     },
     {
       "label": "55～69点",
-      "count": 31,
-      "average_return": -0.043081,
-      "median_return": -0.047452,
-      "gain_30_rate": 0.032258,
-      "loss_20_rate": 0.064516
+      "count": 64,
+      "average_return": -0.059896,
+      "median_return": -0.073499,
+      "gain_30_rate": 0.03125,
+      "loss_20_rate": 0.140625
     },
     {
       "label": "45～54点",
