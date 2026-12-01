@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:44:21.906759Z",
+  "generated_at": "2026-12-01T02:13:17.983344Z",
   "status": "検証運用中",
   "policy_version": 1,
   "snapshot_count": 14,
@@ -11,7 +11,7 @@
       "market_cap": 88.4,
       "per": 84.0,
       "pbr": 88.0,
-      "net_cash_ratio": 85.8,
+      "net_cash_ratio": 85.7,
       "revenue_cagr_3y": 85.8,
       "technical_score": 100.0
     },
