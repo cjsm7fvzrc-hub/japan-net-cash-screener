@@ -1,15 +1,15 @@
 {
   "state": "running",
   "message": "次回の自動処理へ継続します",
-  "total": 4251,
-  "processed": 3800,
+  "total": 4255,
+  "processed": 4000,
   "success": 4251,
   "failed": 0,
   "passed": 131,
-  "progress": 89.4,
-  "started_at": "2026-12-02T16:08:12.407405Z",
-  "updated_at": "2026-12-02T16:12:11.784980Z",
+  "progress": 94.0,
+  "started_at": "2026-12-03T18:11:41.186944Z",
+  "updated_at": "2026-12-03T18:15:44.214925Z",
   "completed_at": "2026-11-24T21:14:25.154599Z",
-  "next_cursor": 3800,
+  "next_cursor": 4000,
   "universe_version": 2
 }
