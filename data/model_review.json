@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:53:35.328973Z",
+  "generated_at": "2026-12-05T10:48:04.740127Z",
   "status": "検証運用中",
   "policy_version": 1,
   "snapshot_count": 15,
@@ -21,20 +21,20 @@
     {
       "days": 30,
       "candidates": {
-        "count": 1192,
-        "average_return": -0.019449,
-        "median_return": -0.020771,
-        "gain_30_rate": 0.019295,
-        "loss_20_rate": 0.044463
+        "count": 1312,
+        "average_return": -0.022633,
+        "median_return": -0.022656,
+        "gain_30_rate": 0.019055,
+        "loss_20_rate": 0.047256
       },
       "control": {
-        "count": 1195,
-        "average_return": -0.038273,
-        "median_return": -0.0203,
-        "gain_30_rate": 0.003347,
-        "loss_20_rate": 0.07364
+        "count": 1315,
+        "average_return": -0.037412,
+        "median_return": -0.020134,
+        "gain_30_rate": 0.003042,
+        "loss_20_rate": 0.069202
       },
-      "excess_return": 0.018824
+      "excess_return": 0.014779
     },
     {
       "days": 90,
