@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04T19:07:01.823893Z",
+  "generated_at": "2026-12-05T01:53:35.328973Z",
   "status": "検証運用中",
   "policy_version": 1,
   "snapshot_count": 15,
   "current_quality": {
-    "stock_count": 4251,
+    "stock_count": 4246,
     "failed_count": 0,
     "coverage_percent": {
       "price": 100.0,
       "market_cap": 88.4,
-      "per": 83.9,
+      "per": 83.8,
       "pbr": 88.0,
-      "net_cash_ratio": 85.7,
+      "net_cash_ratio": 85.8,
       "revenue_cagr_3y": 86.2,
       "technical_score": 100.0
     },
