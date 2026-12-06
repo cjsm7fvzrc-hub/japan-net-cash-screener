@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:19:49.361267Z",
+  "generated_at": "2026-12-06T01:04:05.336016Z",
   "status": "検証運用中",
   "policy_version": 1,
   "snapshot_count": 15,
@@ -12,7 +12,7 @@
       "per": 83.8,
       "pbr": 88.0,
       "net_cash_ratio": 85.8,
-      "revenue_cagr_3y": 86.3,
+      "revenue_cagr_3y": 86.4,
       "technical_score": 100.0
     },
     "anomalies": []
