@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:59:24.894089Z",
+  "generated_at": "2026-12-06T17:58:51.221496Z",
   "status": "検証運用中",
   "policy_version": 1,
   "snapshot_count": 15,
@@ -12,7 +12,7 @@
       "per": 83.8,
       "pbr": 88.0,
       "net_cash_ratio": 85.8,
-      "revenue_cagr_3y": 86.4,
+      "revenue_cagr_3y": 86.6,
       "technical_score": 100.0
     },
     "anomalies": []
@@ -39,20 +39,20 @@
     {
       "days": 90,
       "candidates": {
-        "count": 236,
-        "average_return": -0.069822,
-        "median_return": -0.075389,
+        "count": 354,
+        "average_return": -0.072749,
+        "median_return": -0.077969,
         "gain_30_rate": 0.042373,
-        "loss_20_rate": 0.152542
+        "loss_20_rate": 0.166667
       },
       "control": {
-        "count": 238,
-        "average_return": -0.12154,
-        "median_return": -0.089958,
-        "gain_30_rate": 0.004202,
-        "loss_20_rate": 0.226891
+        "count": 358,
+        "average_return": 0.171177,
+        "median_return": -0.078247,
+        "gain_30_rate": 0.011173,
+        "loss_20_rate": 0.234637
       },
-      "excess_return": 0.051718
+      "excess_return": -0.243926
     },
     {
       "days": 180,
@@ -94,19 +94,19 @@
   "score_bands": [
     {
       "label": "70点以上",
-      "count": 172,
-      "average_return": -0.073516,
-      "median_return": -0.076596,
-      "gain_30_rate": 0.046512,
-      "loss_20_rate": 0.156977
+      "count": 254,
+      "average_return": -0.073296,
+      "median_return": -0.077969,
+      "gain_30_rate": 0.051181,
+      "loss_20_rate": 0.165354
     },
     {
       "label": "55～69点",
-      "count": 64,
-      "average_return": -0.059896,
-      "median_return": -0.073499,
-      "gain_30_rate": 0.03125,
-      "loss_20_rate": 0.140625
+      "count": 100,
+      "average_return": -0.071359,
+      "median_return": -0.076312,
+      "gain_30_rate": 0.02,
+      "loss_20_rate": 0.17
     },
     {
       "label": "45～54点",
@@ -117,7 +117,16 @@
       "loss_20_rate": null
     }
   ],
-  "proposals": [],
+  "proposals": [
+    {
+      "id": "review-score-weights",
+      "status": "承認待ち",
+      "title": "候補スコア配点を再検証",
+      "evidence": "90日成績で候補群が対照群を上回っていません。",
+      "change": "各評価項目の寄与度を検証し、新配点を試験運用する案です。",
+      "risk": "過去データへの過剰適合を招く可能性があります。"
+    }
+  ],
   "safety": {
     "automatic_changes": false,
     "human_approval_required": true
