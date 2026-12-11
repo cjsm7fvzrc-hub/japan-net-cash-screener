@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:34:56.875894Z",
+  "generated_at": "2026-12-11T21:01:20.685272Z",
   "status": "検証運用中",
   "policy_version": 1,
   "snapshot_count": 15,
@@ -12,7 +12,7 @@
       "per": 83.7,
       "pbr": 87.9,
       "net_cash_ratio": 85.7,
-      "revenue_cagr_3y": 87.4,
+      "revenue_cagr_3y": 87.6,
       "technical_score": 100.0
     },
     "anomalies": []
@@ -21,20 +21,20 @@
     {
       "days": 30,
       "candidates": {
-        "count": 1312,
-        "average_return": -0.022633,
-        "median_return": -0.022656,
-        "gain_30_rate": 0.019055,
-        "loss_20_rate": 0.047256
+        "count": 1432,
+        "average_return": -0.020682,
+        "median_return": -0.021384,
+        "gain_30_rate": 0.019553,
+        "loss_20_rate": 0.046089
       },
       "control": {
-        "count": 1315,
-        "average_return": -0.037412,
-        "median_return": -0.020134,
-        "gain_30_rate": 0.003042,
-        "loss_20_rate": 0.069202
+        "count": 1435,
+        "average_return": -0.032693,
+        "median_return": -0.018157,
+        "gain_30_rate": 0.004181,
+        "loss_20_rate": 0.063415
       },
-      "excess_return": 0.014779
+      "excess_return": 0.012011
     },
     {
       "days": 90,
