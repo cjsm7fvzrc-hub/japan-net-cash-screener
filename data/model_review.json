@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T05:16:16.511134Z",
+  "generated_at": "2026-12-16T01:15:51.631015Z",
   "status": "検証運用中",
   "policy_version": 1,
-  "snapshot_count": 15,
+  "snapshot_count": 16,
   "current_quality": {
     "stock_count": 4255,
     "failed_count": 0,
