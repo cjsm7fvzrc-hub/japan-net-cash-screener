@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:04:55.859116Z",
+  "generated_at": "2026-12-23T02:28:09.593461Z",
   "status": "検証運用中",
   "policy_version": 1,
   "snapshot_count": 17,
@@ -39,20 +39,20 @@
     {
       "days": 90,
       "candidates": {
-        "count": 472,
-        "average_return": -0.068927,
-        "median_return": -0.073593,
-        "gain_30_rate": 0.04661,
-        "loss_20_rate": 0.158898
+        "count": 590,
+        "average_return": -0.063724,
+        "median_return": -0.072539,
+        "gain_30_rate": 0.049153,
+        "loss_20_rate": 0.155932
       },
       "control": {
-        "count": 478,
-        "average_return": 0.116697,
-        "median_return": -0.065687,
-        "gain_30_rate": 0.012552,
-        "loss_20_rate": 0.217573
+        "count": 597,
+        "average_return": 0.077871,
+        "median_return": -0.06477,
+        "gain_30_rate": 0.0134,
+        "loss_20_rate": 0.21608
       },
-      "excess_return": -0.185624
+      "excess_return": -0.141595
     },
     {
       "days": 180,
@@ -94,19 +94,19 @@
   "score_bands": [
     {
       "label": "70点以上",
-      "count": 339,
-      "average_return": -0.070223,
-      "median_return": -0.078474,
-      "gain_30_rate": 0.056047,
-      "loss_20_rate": 0.165192
+      "count": 428,
+      "average_return": -0.067306,
+      "median_return": -0.080801,
+      "gain_30_rate": 0.058411,
+      "loss_20_rate": 0.168224
     },
     {
       "label": "55～69点",
-      "count": 133,
-      "average_return": -0.065624,
-      "median_return": -0.063584,
-      "gain_30_rate": 0.022556,
-      "loss_20_rate": 0.142857
+      "count": 162,
+      "average_return": -0.054263,
+      "median_return": -0.060259,
+      "gain_30_rate": 0.024691,
+      "loss_20_rate": 0.123457
     },
     {
       "label": "45～54点",
