@@ -1,15 +1,15 @@
 {
-  "state": "completed",
-  "message": "全上場銘柄の更新が完了しました",
+  "state": "running",
+  "message": "次回の自動処理へ継続します",
   "total": 4255,
-  "processed": 4255,
+  "processed": 200,
   "success": 4255,
   "failed": 0,
   "passed": 116,
-  "progress": 100.0,
-  "started_at": "2026-12-26T20:55:27.114128Z",
-  "updated_at": "2026-12-26T20:56:48.405899Z",
+  "progress": 4.7,
+  "started_at": "2026-12-27T00:51:29.957709Z",
+  "updated_at": "2026-12-27T00:56:16.260461Z",
   "completed_at": "2026-12-26T20:56:48.405871Z",
-  "next_cursor": 0,
+  "next_cursor": 200,
   "universe_version": 2
 }
