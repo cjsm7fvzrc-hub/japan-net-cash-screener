@@ -41814,6 +41814,2176 @@
         }
       ],
       "outcomes": {}
+    },
+    {
+      "key": "2026-W53",
+      "captured_at": "2027-01-02T06:23:32.256936Z",
+      "policy_version": 1,
+      "candidates": [
+        {
+          "code": "8700",
+          "name": "丸八証券",
+          "price": 2125.0,
+          "investment_score": 96,
+          "tenbagger_score": 97,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4262",
+          "name": "ニフティライフスタイル",
+          "price": 1355.0,
+          "investment_score": 71,
+          "tenbagger_score": 94,
+          "risk_score": 15,
+          "type": "成長初動型"
+        },
+        {
+          "code": "6149",
+          "name": "小田原エンジニアリング",
+          "price": 2479.0,
+          "investment_score": 80,
+          "tenbagger_score": 90,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "7089",
+          "name": "フォースタートアップス",
+          "price": 1289.0,
+          "investment_score": 87,
+          "tenbagger_score": 88,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4486",
+          "name": "ユナイトアンドグロウ",
+          "price": 704.0,
+          "investment_score": 84,
+          "tenbagger_score": 88,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "8747",
+          "name": "豊トラスティ証券",
+          "price": 1619.0,
+          "investment_score": 63,
+          "tenbagger_score": 88,
+          "risk_score": 30,
+          "type": "変身型"
+        },
+        {
+          "code": "9560",
+          "name": "プログリット",
+          "price": 1022.0,
+          "investment_score": 79,
+          "tenbagger_score": 87,
+          "risk_score": 5,
+          "type": "変身型"
+        },
+        {
+          "code": "3558",
+          "name": "ジェイドグループ",
+          "price": 1417.0,
+          "investment_score": 79,
+          "tenbagger_score": 86,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "2408",
+          "name": "ＫＧ情報",
+          "price": 800.0,
+          "investment_score": 88,
+          "tenbagger_score": 85,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "476A",
+          "name": "辻・本郷ＩＴコンサルティング",
+          "price": 2610.0,
+          "investment_score": 73,
+          "tenbagger_score": 85,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "5621",
+          "name": "ヒューマンテクノロジーズ",
+          "price": 1671.0,
+          "investment_score": 78,
+          "tenbagger_score": 84,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "334A",
+          "name": "ビジュアル・プロセッシング・ジャパン",
+          "price": 921.0,
+          "investment_score": 73,
+          "tenbagger_score": 84,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "7608",
+          "name": "エスケイジャパン",
+          "price": 727.0,
+          "investment_score": 70,
+          "tenbagger_score": 84,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "7080",
+          "name": "スポーツフィールド",
+          "price": 799.0,
+          "investment_score": 81,
+          "tenbagger_score": 83,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "3454",
+          "name": "ファーストブラザーズ",
+          "price": 1120.0,
+          "investment_score": 74,
+          "tenbagger_score": 82,
+          "risk_score": 36,
+          "type": "変身型"
+        },
+        {
+          "code": "6927",
+          "name": "ヘリオス　テクノ　ホールディング",
+          "price": 917.0,
+          "investment_score": 65,
+          "tenbagger_score": 82,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "248A",
+          "name": "キッズスター",
+          "price": 709.0,
+          "investment_score": 59,
+          "tenbagger_score": 82,
+          "risk_score": 38,
+          "type": "成長初動型"
+        },
+        {
+          "code": "5572",
+          "name": "Ｒｉｄｇｅ－ｉ",
+          "price": 3560.0,
+          "investment_score": 85,
+          "tenbagger_score": 81,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4224",
+          "name": "ロンシール工業",
+          "price": 2913.0,
+          "investment_score": 82,
+          "tenbagger_score": 81,
+          "risk_score": 0,
+          "type": "清原型"
+        },
+        {
+          "code": "5136",
+          "name": "ｔｒｉｐｌａ",
+          "price": 2826.0,
+          "investment_score": 81,
+          "tenbagger_score": 81,
+          "risk_score": 5,
+          "type": "変身型"
+        },
+        {
+          "code": "369A",
+          "name": "エータイ",
+          "price": 2255.0,
+          "investment_score": 80,
+          "tenbagger_score": 81,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "6572",
+          "name": "オープングループ",
+          "price": 212.0,
+          "investment_score": 76,
+          "tenbagger_score": 81,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "7887",
+          "name": "南海プライウッド",
+          "price": 1316.0,
+          "investment_score": 75,
+          "tenbagger_score": 81,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4380",
+          "name": "Ｍマート",
+          "price": 632.0,
+          "investment_score": 75,
+          "tenbagger_score": 81,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "3494",
+          "name": "マリオン",
+          "price": 342.0,
+          "investment_score": 72,
+          "tenbagger_score": 81,
+          "risk_score": 36,
+          "type": "変身型"
+        },
+        {
+          "code": "1768",
+          "name": "ソネック",
+          "price": 1002.0,
+          "investment_score": 69,
+          "tenbagger_score": 81,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "4976",
+          "name": "東洋ドライルーブ",
+          "price": 1574.0,
+          "investment_score": 64,
+          "tenbagger_score": 81,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "598A",
+          "name": "チャットプラス",
+          "price": 931.0,
+          "investment_score": 58,
+          "tenbagger_score": 81,
+          "risk_score": 8,
+          "type": "変身型"
+        },
+        {
+          "code": "7347",
+          "name": "マーキュリアホールディングス",
+          "price": 785.0,
+          "investment_score": 85,
+          "tenbagger_score": 80,
+          "risk_score": 8,
+          "type": "変身型"
+        },
+        {
+          "code": "7442",
+          "name": "中山福",
+          "price": 489.0,
+          "investment_score": 82,
+          "tenbagger_score": 80,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "142A",
+          "name": "ジンジブ",
+          "price": 715.0,
+          "investment_score": 80,
+          "tenbagger_score": 80,
+          "risk_score": 36,
+          "type": "変身型"
+        },
+        {
+          "code": "4624",
+          "name": "イサム塗料",
+          "price": 4265.0,
+          "investment_score": 78,
+          "tenbagger_score": 80,
+          "risk_score": 0,
+          "type": "清原型"
+        },
+        {
+          "code": "343A",
+          "name": "ＩＡＣＥトラベル",
+          "price": 1243.0,
+          "investment_score": 64,
+          "tenbagger_score": 80,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "3377",
+          "name": "バイク王＆カンパニー",
+          "price": 447.0,
+          "investment_score": 61,
+          "tenbagger_score": 80,
+          "risk_score": 12,
+          "type": "変身型"
+        },
+        {
+          "code": "6138",
+          "name": "ダイジェット工業",
+          "price": 1766.0,
+          "investment_score": 85,
+          "tenbagger_score": 79,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "6391",
+          "name": "加地テック",
+          "price": 7850.0,
+          "investment_score": 80,
+          "tenbagger_score": 79,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "3698",
+          "name": "ＣＲＩ・ミドルウェア",
+          "price": 920.0,
+          "investment_score": 76,
+          "tenbagger_score": 79,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "228A",
+          "name": "オプロ",
+          "price": 1613.0,
+          "investment_score": 74,
+          "tenbagger_score": 79,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "7937",
+          "name": "ツツミ",
+          "price": 2441.0,
+          "investment_score": 70,
+          "tenbagger_score": 79,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "7264",
+          "name": "ムロコーポレーション",
+          "price": 1345.0,
+          "investment_score": 64,
+          "tenbagger_score": 79,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "8705",
+          "name": "日産証券グループ",
+          "price": 200.0,
+          "investment_score": 62,
+          "tenbagger_score": 79,
+          "risk_score": 30,
+          "type": "変身型"
+        },
+        {
+          "code": "3045",
+          "name": "カワサキ",
+          "price": 1480.0,
+          "investment_score": 58,
+          "tenbagger_score": 79,
+          "risk_score": 51,
+          "type": "成長初動型"
+        },
+        {
+          "code": "7131",
+          "name": "のむら産業",
+          "price": 3560.0,
+          "investment_score": 71,
+          "tenbagger_score": 78,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "1443",
+          "name": "技研ホールディングス",
+          "price": 236.0,
+          "investment_score": 69,
+          "tenbagger_score": 78,
+          "risk_score": 18,
+          "type": "清原型"
+        },
+        {
+          "code": "373A",
+          "name": "リップス",
+          "price": 1318.0,
+          "investment_score": 61,
+          "tenbagger_score": 78,
+          "risk_score": 15,
+          "type": "成長初動型"
+        },
+        {
+          "code": "8739",
+          "name": "スパークス・グループ",
+          "price": 2392.0,
+          "investment_score": 86,
+          "tenbagger_score": 77,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4335",
+          "name": "ＩＰＳホールディングス",
+          "price": 1135.0,
+          "investment_score": 82,
+          "tenbagger_score": 77,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "6864",
+          "name": "エヌエフホールディングス",
+          "price": 1765.0,
+          "investment_score": 79,
+          "tenbagger_score": 77,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "5018",
+          "name": "ＭＯＲＥＳＣＯ",
+          "price": 3105.0,
+          "investment_score": 79,
+          "tenbagger_score": 77,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "8927",
+          "name": "明豊エンタープライズ",
+          "price": 402.0,
+          "investment_score": 71,
+          "tenbagger_score": 77,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "6577",
+          "name": "ベストワンドットコム",
+          "price": 907.0,
+          "investment_score": 71,
+          "tenbagger_score": 77,
+          "risk_score": 8,
+          "type": "変身型"
+        },
+        {
+          "code": "5587",
+          "name": "インバウンドプラットフォーム",
+          "price": 723.0,
+          "investment_score": 66,
+          "tenbagger_score": 77,
+          "risk_score": 15,
+          "type": "成長初動型"
+        },
+        {
+          "code": "7351",
+          "name": "グッドパッチ",
+          "price": 409.0,
+          "investment_score": 63,
+          "tenbagger_score": 77,
+          "risk_score": 15,
+          "type": "成長初動型"
+        },
+        {
+          "code": "6408",
+          "name": "小倉クラッチ",
+          "price": 4500.0,
+          "investment_score": 80,
+          "tenbagger_score": 76,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4172",
+          "name": "Ｈｉクラテス",
+          "price": 2238.0,
+          "investment_score": 80,
+          "tenbagger_score": 76,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4231",
+          "name": "タイガースポリマー",
+          "price": 1291.0,
+          "investment_score": 79,
+          "tenbagger_score": 76,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "421A",
+          "name": "ムービン・ストラテジック・キャリア",
+          "price": 3975.0,
+          "investment_score": 78,
+          "tenbagger_score": 76,
+          "risk_score": 5,
+          "type": "変身型"
+        },
+        {
+          "code": "4051",
+          "name": "ＧＭＯフィナンシャルゲート",
+          "price": 5960.0,
+          "investment_score": 78,
+          "tenbagger_score": 76,
+          "risk_score": 5,
+          "type": "変身型"
+        },
+        {
+          "code": "4102",
+          "name": "丸尾カルシウム",
+          "price": 1530.0,
+          "investment_score": 73,
+          "tenbagger_score": 76,
+          "risk_score": 0,
+          "type": "清原型"
+        },
+        {
+          "code": "5537",
+          "name": "ＡｌｂａＬｉｎｋ",
+          "price": 1576.0,
+          "investment_score": 73,
+          "tenbagger_score": 76,
+          "risk_score": 13,
+          "type": "変身型"
+        },
+        {
+          "code": "4414",
+          "name": "フレクト",
+          "price": 944.0,
+          "investment_score": 68,
+          "tenbagger_score": 76,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "7162",
+          "name": "アストマックス",
+          "price": 246.0,
+          "investment_score": 68,
+          "tenbagger_score": 76,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "2654",
+          "name": "アスモ",
+          "price": 363.0,
+          "investment_score": 67,
+          "tenbagger_score": 76,
+          "risk_score": 15,
+          "type": "成長初動型"
+        },
+        {
+          "code": "7677",
+          "name": "ヤシマキザイ",
+          "price": 2596.0,
+          "investment_score": 64,
+          "tenbagger_score": 76,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "2173",
+          "name": "博展",
+          "price": 703.0,
+          "investment_score": 59,
+          "tenbagger_score": 76,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "7521",
+          "name": "ムサシ",
+          "price": 2700.0,
+          "investment_score": 57,
+          "tenbagger_score": 76,
+          "risk_score": 30,
+          "type": "継続観察"
+        },
+        {
+          "code": "7544",
+          "name": "スリーエフ",
+          "price": 540.0,
+          "investment_score": 57,
+          "tenbagger_score": 76,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "6964",
+          "name": "サンコー",
+          "price": 708.0,
+          "investment_score": 79,
+          "tenbagger_score": 75,
+          "risk_score": 0,
+          "type": "清原型"
+        },
+        {
+          "code": "5575",
+          "name": "Ｇｌｏｂｅｅ",
+          "price": 1125.0,
+          "investment_score": 75,
+          "tenbagger_score": 75,
+          "risk_score": 12,
+          "type": "継続観察"
+        },
+        {
+          "code": "9218",
+          "name": "メンタルヘルステクノロジーズ",
+          "price": 708.0,
+          "investment_score": 73,
+          "tenbagger_score": 75,
+          "risk_score": 36,
+          "type": "変身型"
+        },
+        {
+          "code": "7069",
+          "name": "サイバー・バズ",
+          "price": 406.0,
+          "investment_score": 72,
+          "tenbagger_score": 75,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "6743",
+          "name": "大同信号",
+          "price": 1128.0,
+          "investment_score": 70,
+          "tenbagger_score": 75,
+          "risk_score": 0,
+          "type": "清原型"
+        },
+        {
+          "code": "7902",
+          "name": "ソノコム",
+          "price": 1133.0,
+          "investment_score": 66,
+          "tenbagger_score": 75,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "291A",
+          "name": "リスキル",
+          "price": 1992.0,
+          "investment_score": 66,
+          "tenbagger_score": 75,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4012",
+          "name": "アクシス",
+          "price": 1688.0,
+          "investment_score": 65,
+          "tenbagger_score": 75,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "151A",
+          "name": "ダイブグループ",
+          "price": 526.0,
+          "investment_score": 65,
+          "tenbagger_score": 75,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "9867",
+          "name": "ソレキア",
+          "price": 7970.0,
+          "investment_score": 59,
+          "tenbagger_score": 75,
+          "risk_score": 15,
+          "type": "清原型"
+        },
+        {
+          "code": "7175",
+          "name": "今村証券",
+          "price": 1679.0,
+          "investment_score": 59,
+          "tenbagger_score": 75,
+          "risk_score": 15,
+          "type": "清原型"
+        },
+        {
+          "code": "6033",
+          "name": "エクストリーム",
+          "price": 1537.0,
+          "investment_score": 58,
+          "tenbagger_score": 75,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "4310",
+          "name": "ドリームインキュベータ",
+          "price": 2554.0,
+          "investment_score": 82,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4247",
+          "name": "ポバール興業",
+          "price": 1447.0,
+          "investment_score": 78,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "4765",
+          "name": "ＳＢＩグローバルアセットマネジメント",
+          "price": 611.0,
+          "investment_score": 78,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "6647",
+          "name": "森尾電機",
+          "price": 3270.0,
+          "investment_score": 77,
+          "tenbagger_score": 74,
+          "risk_score": 12,
+          "type": "変身型"
+        },
+        {
+          "code": "6356",
+          "name": "日本ギア工業",
+          "price": 1221.0,
+          "investment_score": 76,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "3915",
+          "name": "テラスカイ",
+          "price": 2269.0,
+          "investment_score": 72,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "9245",
+          "name": "リベロ",
+          "price": 1945.0,
+          "investment_score": 71,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "6488",
+          "name": "ヨシタケ",
+          "price": 1038.0,
+          "investment_score": 70,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "3640",
+          "name": "電算",
+          "price": 2550.0,
+          "investment_score": 69,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "5592",
+          "name": "くすりの窓口",
+          "price": 2238.0,
+          "investment_score": 67,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "3842",
+          "name": "ネクストジェン",
+          "price": 1428.0,
+          "investment_score": 65,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "7033",
+          "name": "マネジメントソリューションズ",
+          "price": 1529.0,
+          "investment_score": 63,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "2323",
+          "name": "ｆｏｎｆｕｎ",
+          "price": 285.0,
+          "investment_score": 60,
+          "tenbagger_score": 74,
+          "risk_score": 36,
+          "type": "変身型"
+        },
+        {
+          "code": "500A",
+          "name": "ＴＯブックス",
+          "price": 3385.0,
+          "investment_score": 58,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "6176",
+          "name": "ブランジスタ",
+          "price": 789.0,
+          "investment_score": 58,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "4440",
+          "name": "ヴィッツ",
+          "price": 1563.0,
+          "investment_score": 57,
+          "tenbagger_score": 74,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "3565",
+          "name": "アセンテック",
+          "price": 478.0,
+          "investment_score": 56,
+          "tenbagger_score": 74,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "6943",
+          "name": "ＮＫＫスイッチズ",
+          "price": 7140.0,
+          "investment_score": 80,
+          "tenbagger_score": 73,
+          "risk_score": 12,
+          "type": "変身型"
+        },
+        {
+          "code": "6855",
+          "name": "日本電子材料",
+          "price": 5910.0,
+          "investment_score": 79,
+          "tenbagger_score": 73,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "6494",
+          "name": "ＮＦＫホールディングス",
+          "price": 90.0,
+          "investment_score": 77,
+          "tenbagger_score": 73,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "9554",
+          "name": "ＡＶｉＣ",
+          "price": 1837.0,
+          "investment_score": 76,
+          "tenbagger_score": 73,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "9478",
+          "name": "ＳＥホールディングス・アンド・インキュベーションズ",
+          "price": 510.0,
+          "investment_score": 75,
+          "tenbagger_score": 73,
+          "risk_score": 0,
+          "type": "清原型"
+        },
+        {
+          "code": "4490",
+          "name": "ビザスク",
+          "price": 558.0,
+          "investment_score": 71,
+          "tenbagger_score": 73,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "9343",
+          "name": "アイビス",
+          "price": 702.0,
+          "investment_score": 67,
+          "tenbagger_score": 73,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "4495",
+          "name": "アイキューブドシステムズ",
+          "price": 1813.0,
+          "investment_score": 63,
+          "tenbagger_score": 73,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "340A",
+          "name": "ジグザグ",
+          "price": 228.0,
+          "investment_score": 61,
+          "tenbagger_score": 73,
+          "risk_score": 20,
+          "type": "変身型"
+        },
+        {
+          "code": "9476",
+          "name": "中央経済社ホールディングス",
+          "price": 921.0,
+          "investment_score": 61,
+          "tenbagger_score": 73,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "6357",
+          "name": "三精テクノロジーズ",
+          "price": 2546.0,
+          "investment_score": 59,
+          "tenbagger_score": 73,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "7782",
+          "name": "シンシア",
+          "price": 521.0,
+          "investment_score": 58,
+          "tenbagger_score": 73,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "244A",
+          "name": "グロースエクスパートナーズ",
+          "price": 1118.0,
+          "investment_score": 56,
+          "tenbagger_score": 73,
+          "risk_score": 30,
+          "type": "成長初動型"
+        },
+        {
+          "code": "9686",
+          "name": "東洋テック",
+          "price": 1625.0,
+          "investment_score": 55,
+          "tenbagger_score": 73,
+          "risk_score": 48,
+          "type": "変身型"
+        },
+        {
+          "code": "621A",
+          "name": "オーディオストック",
+          "price": 965.0,
+          "investment_score": 54,
+          "tenbagger_score": 73,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "8226",
+          "name": "理経",
+          "price": 347.0,
+          "investment_score": 53,
+          "tenbagger_score": 73,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "589A",
+          "name": "ネイス",
+          "price": 890.0,
+          "investment_score": 49,
+          "tenbagger_score": 73,
+          "risk_score": 36,
+          "type": "変身型"
+        },
+        {
+          "code": "8891",
+          "name": "ＡＭＧホールディングス",
+          "price": 2488.0,
+          "investment_score": 78,
+          "tenbagger_score": 72,
+          "risk_score": 22,
+          "type": "成長初動型"
+        },
+        {
+          "code": "9467",
+          "name": "アルファポリス",
+          "price": 853.0,
+          "investment_score": 77,
+          "tenbagger_score": 72,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8138",
+          "name": "三京化成",
+          "price": 4240.0,
+          "investment_score": 76,
+          "tenbagger_score": 72,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "1930",
+          "name": "北陸電気工事",
+          "price": 1740.0,
+          "investment_score": 75,
+          "tenbagger_score": 72,
+          "risk_score": 12,
+          "type": "成長初動型"
+        },
+        {
+          "code": "3277",
+          "name": "サンセイランディック",
+          "price": 800.0,
+          "investment_score": 74,
+          "tenbagger_score": 72,
+          "risk_score": 22,
+          "type": "変身型"
+        },
+        {
+          "code": "3236",
+          "name": "プロパスト",
+          "price": 283.0,
+          "investment_score": 71,
+          "tenbagger_score": 72,
+          "risk_score": 0,
+          "type": "清原型"
+        },
+        {
+          "code": "8119",
+          "name": "三栄コーポレーション",
+          "price": 800.0,
+          "investment_score": 70,
+          "tenbagger_score": 72,
+          "risk_score": 0,
+          "type": "変身型"
+        }
+      ],
+      "control": [
+        {
+          "code": "9104",
+          "name": "商船三井",
+          "price": 2587.5,
+          "investment_score": 36,
+          "tenbagger_score": 36,
+          "risk_score": 51,
+          "type": "継続観察"
+        },
+        {
+          "code": "3166",
+          "name": "ＯＣＨＩホールディングス",
+          "price": 1431.0,
+          "investment_score": 47,
+          "tenbagger_score": 42,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "9663",
+          "name": "ナガワ",
+          "price": 4740.0,
+          "investment_score": 28,
+          "tenbagger_score": 27,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "8742",
+          "name": "小林洋行",
+          "price": 443.0,
+          "investment_score": 42,
+          "tenbagger_score": 36,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "600A",
+          "name": "ニッセイＥＴＦ　ラッセル２０００",
+          "price": 1806.0,
+          "investment_score": 12,
+          "tenbagger_score": 0,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "3293",
+          "name": "アズマハウス",
+          "price": 736.0,
+          "investment_score": 40,
+          "tenbagger_score": 43,
+          "risk_score": 36,
+          "type": "継続観察"
+        },
+        {
+          "code": "3402",
+          "name": "東レ",
+          "price": 1446.0,
+          "investment_score": 44,
+          "tenbagger_score": 23,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "1568",
+          "name": "ＴＯＰＩＸブル２倍上場投信",
+          "price": 904.7000122070312,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8015",
+          "name": "豊田通商",
+          "price": 6415.0,
+          "investment_score": 42,
+          "tenbagger_score": 29,
+          "risk_score": 48,
+          "type": "継続観察"
+        },
+        {
+          "code": "2554",
+          "name": "ＮＥＸＴ　ＦＵＮＤＳ　ブルームバーグ米国投資適格社債（１－１０年）インデックス（為替ヘッジあり）連動型上場投信",
+          "price": 717.0,
+          "investment_score": 14,
+          "tenbagger_score": 5,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "1319",
+          "name": "ＮＥＸＴ　ＦＵＮＤＳ　日経３００株価指数連動型上場投信",
+          "price": 750.2999877929688,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8377",
+          "name": "ほくほくフィナンシャルグループ",
+          "price": 678.5,
+          "investment_score": 35,
+          "tenbagger_score": 24,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "3417",
+          "name": "大木ヘルスケアホールディングス",
+          "price": 930.0,
+          "investment_score": 25,
+          "tenbagger_score": 27,
+          "risk_score": 37,
+          "type": "継続観察"
+        },
+        {
+          "code": "7462",
+          "name": "ＣＡＰＩＴＡ",
+          "price": 407.0,
+          "investment_score": 29,
+          "tenbagger_score": 20,
+          "risk_score": 34,
+          "type": "継続観察"
+        },
+        {
+          "code": "5252",
+          "name": "日本ナレッジ",
+          "price": 896.0,
+          "investment_score": 39,
+          "tenbagger_score": 30,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8871",
+          "name": "ゴールドクレスト",
+          "price": 2490.0,
+          "investment_score": 20,
+          "tenbagger_score": 25,
+          "risk_score": 88,
+          "type": "継続観察"
+        },
+        {
+          "code": "3295",
+          "name": "ヒューリックリート投資法人",
+          "price": 141400.0,
+          "investment_score": 19,
+          "tenbagger_score": 15,
+          "risk_score": 36,
+          "type": "継続観察"
+        },
+        {
+          "code": "5110",
+          "name": "住友ゴム工業",
+          "price": 1998.5,
+          "investment_score": 33,
+          "tenbagger_score": 26,
+          "risk_score": 63,
+          "type": "継続観察"
+        },
+        {
+          "code": "4816",
+          "name": "東映アニメーション",
+          "price": 3410.0,
+          "investment_score": 27,
+          "tenbagger_score": 23,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "6958",
+          "name": "日本シイエムケイ",
+          "price": 765.0,
+          "investment_score": 50,
+          "tenbagger_score": 31,
+          "risk_score": 18,
+          "type": "継続観察"
+        },
+        {
+          "code": "2620",
+          "name": "ｉシェアーズ　米国債１－３年　ＥＴＦ",
+          "price": 375.20001220703125,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "1651",
+          "name": "ｉＦｒｅｅＥＴＦ　ＴＯＰＩＸ高配当４０指数",
+          "price": 3320.0,
+          "investment_score": 19,
+          "tenbagger_score": 14,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "517A",
+          "name": "ｉＦｒｅｅＥＴＦ　米ドル・ベア（１倍）",
+          "price": 1878.0,
+          "investment_score": 14,
+          "tenbagger_score": 5,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "6989",
+          "name": "北陸電気工業",
+          "price": 4170.0,
+          "investment_score": 40,
+          "tenbagger_score": 33,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "7375",
+          "name": "リファインバースグループ",
+          "price": 1004.0,
+          "investment_score": 46,
+          "tenbagger_score": 41,
+          "risk_score": 41,
+          "type": "成長初動型"
+        },
+        {
+          "code": "1813",
+          "name": "不動テトラ",
+          "price": 2947.0,
+          "investment_score": 47,
+          "tenbagger_score": 39,
+          "risk_score": 22,
+          "type": "継続観察"
+        },
+        {
+          "code": "2122",
+          "name": "インタースペース",
+          "price": 1360.0,
+          "investment_score": 55,
+          "tenbagger_score": 44,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "1803",
+          "name": "清水建設",
+          "price": 2393.5,
+          "investment_score": 38,
+          "tenbagger_score": 36,
+          "risk_score": 18,
+          "type": "継続観察"
+        },
+        {
+          "code": "6336",
+          "name": "石井表記",
+          "price": 1290.0,
+          "investment_score": 45,
+          "tenbagger_score": 40,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "4613",
+          "name": "関西ペイント",
+          "price": 3062.0,
+          "investment_score": 36,
+          "tenbagger_score": 30,
+          "risk_score": 51,
+          "type": "継続観察"
+        },
+        {
+          "code": "6309",
+          "name": "巴工業",
+          "price": 1989.0,
+          "investment_score": 42,
+          "tenbagger_score": 42,
+          "risk_score": 12,
+          "type": "継続観察"
+        },
+        {
+          "code": "8032",
+          "name": "日本紙パルプ商事",
+          "price": 1149.0,
+          "investment_score": 43,
+          "tenbagger_score": 21,
+          "risk_score": 18,
+          "type": "継続観察"
+        },
+        {
+          "code": "6367",
+          "name": "ダイキン工業",
+          "price": 23510.0,
+          "investment_score": 38,
+          "tenbagger_score": 23,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "6870",
+          "name": "日本フェンオール",
+          "price": 1834.0,
+          "investment_score": 54,
+          "tenbagger_score": 44,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "1490",
+          "name": "上場インデックスファンドＭＳＣＩ日本株高配当低ボラティリティ（βヘッジ）",
+          "price": 8228.0,
+          "investment_score": 23,
+          "tenbagger_score": 18,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "2003",
+          "name": "日東富士製粉",
+          "price": 1965.0,
+          "investment_score": 46,
+          "tenbagger_score": 29,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8928",
+          "name": "穴吹興産",
+          "price": 2293.0,
+          "investment_score": 26,
+          "tenbagger_score": 27,
+          "risk_score": 52,
+          "type": "継続観察"
+        },
+        {
+          "code": "8278",
+          "name": "フジ",
+          "price": 1980.0,
+          "investment_score": 21,
+          "tenbagger_score": 17,
+          "risk_score": 51,
+          "type": "継続観察"
+        },
+        {
+          "code": "2485",
+          "name": "ティア",
+          "price": 400.0,
+          "investment_score": 30,
+          "tenbagger_score": 42,
+          "risk_score": 44,
+          "type": "継続観察"
+        },
+        {
+          "code": "8165",
+          "name": "千趣会",
+          "price": 63.0,
+          "investment_score": 27,
+          "tenbagger_score": 19,
+          "risk_score": 22,
+          "type": "継続観察"
+        },
+        {
+          "code": "9869",
+          "name": "加藤産業",
+          "price": 6240.0,
+          "investment_score": 33,
+          "tenbagger_score": 34,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "6526",
+          "name": "ソシオネクスト",
+          "price": 1910.0,
+          "investment_score": 24,
+          "tenbagger_score": 2,
+          "risk_score": 42,
+          "type": "継続観察"
+        },
+        {
+          "code": "7837",
+          "name": "アールシーコア",
+          "price": 313.0,
+          "investment_score": 23,
+          "tenbagger_score": 7,
+          "risk_score": 30,
+          "type": "継続観察"
+        },
+        {
+          "code": "3280",
+          "name": "エストラスト",
+          "price": 1020.0,
+          "investment_score": 35,
+          "tenbagger_score": 44,
+          "risk_score": 22,
+          "type": "継続観察"
+        },
+        {
+          "code": "3186",
+          "name": "ネクステージ",
+          "price": 2552.0,
+          "investment_score": 41,
+          "tenbagger_score": 31,
+          "risk_score": 36,
+          "type": "成長初動型"
+        },
+        {
+          "code": "2239",
+          "name": "上場インデックスファンドＳ＆Ｐ５００先物レバレッジ２倍",
+          "price": 23990.0,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "9818",
+          "name": "大丸エナウィン",
+          "price": 1528.0,
+          "investment_score": 60,
+          "tenbagger_score": 44,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "4527",
+          "name": "ロート製薬",
+          "price": 2528.0,
+          "investment_score": 27,
+          "tenbagger_score": 21,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "3080",
+          "name": "ジェーソン",
+          "price": 844.0,
+          "investment_score": 31,
+          "tenbagger_score": 33,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "3834",
+          "name": "朝日ネット",
+          "price": 547.0,
+          "investment_score": 38,
+          "tenbagger_score": 38,
+          "risk_score": 27,
+          "type": "継続観察"
+        },
+        {
+          "code": "186A",
+          "name": "アストロスケールホールディングス",
+          "price": 967.0,
+          "investment_score": 20,
+          "tenbagger_score": 15,
+          "risk_score": 63,
+          "type": "成長初動型"
+        },
+        {
+          "code": "2659",
+          "name": "サンエー",
+          "price": 3365.0,
+          "investment_score": 33,
+          "tenbagger_score": 24,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "3548",
+          "name": "バロックジャパンリミテッド",
+          "price": 507.0,
+          "investment_score": 18,
+          "tenbagger_score": 13,
+          "risk_score": 18,
+          "type": "継続観察"
+        },
+        {
+          "code": "3793",
+          "name": "ドリコム",
+          "price": 437.0,
+          "investment_score": 50,
+          "tenbagger_score": 40,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "2567",
+          "name": "ＮＺＡＭ　ＥＴＦ　Ｓ＆Ｐ／ＪＰＸカーボン・エフィシェント指数",
+          "price": 523.9000244140625,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "2066",
+          "name": "ＮＥＸＴ　ＮＯＴＥＳ　東証ＲＥＩＴ（ドルヘッジ、ネットリターン）ＥＴＮ",
+          "price": 23860.0,
+          "investment_score": 13,
+          "tenbagger_score": 5,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "2926",
+          "name": "篠崎屋",
+          "price": 103.0,
+          "investment_score": 40,
+          "tenbagger_score": 44,
+          "risk_score": 8,
+          "type": "継続観察"
+        },
+        {
+          "code": "6289",
+          "name": "技研製作所",
+          "price": 2008.0,
+          "investment_score": 26,
+          "tenbagger_score": 20,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "8368",
+          "name": "百五銀行",
+          "price": 1681.0,
+          "investment_score": 41,
+          "tenbagger_score": 37,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "4768",
+          "name": "大塚商会",
+          "price": 4175.0,
+          "investment_score": 20,
+          "tenbagger_score": 17,
+          "risk_score": 37,
+          "type": "成長初動型"
+        },
+        {
+          "code": "2109",
+          "name": "ＤＭ三井製糖",
+          "price": 3590.0,
+          "investment_score": 31,
+          "tenbagger_score": 32,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "7067",
+          "name": "ブランディングテクノロジー",
+          "price": 982.0,
+          "investment_score": 39,
+          "tenbagger_score": 32,
+          "risk_score": 8,
+          "type": "継続観察"
+        },
+        {
+          "code": "6330",
+          "name": "東洋エンジニアリング",
+          "price": 2596.0,
+          "investment_score": 23,
+          "tenbagger_score": 9,
+          "risk_score": 30,
+          "type": "継続観察"
+        },
+        {
+          "code": "8410",
+          "name": "セブン銀行",
+          "price": 346.6000061035156,
+          "investment_score": 30,
+          "tenbagger_score": 23,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "2644",
+          "name": "グローバルＸ　半導体関連－日本株式　ＥＴＦ",
+          "price": 2948.0,
+          "investment_score": 14,
+          "tenbagger_score": 3,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8097",
+          "name": "三愛オブリ",
+          "price": 2386.0,
+          "investment_score": 36,
+          "tenbagger_score": 19,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "2204",
+          "name": "中村屋",
+          "price": 3120.0,
+          "investment_score": 25,
+          "tenbagger_score": 28,
+          "risk_score": 36,
+          "type": "継続観察"
+        },
+        {
+          "code": "2089",
+          "name": "ＮＺＡＭ　ＥＴＦ　ＤＡＸ（為替ヘッジあり）",
+          "price": 2878.0,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "7839",
+          "name": "ＳＨＯＥＩ",
+          "price": 2287.0,
+          "investment_score": 47,
+          "tenbagger_score": 29,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "4193",
+          "name": "ファブリカホールディングス",
+          "price": 2005.0,
+          "investment_score": 41,
+          "tenbagger_score": 40,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8424",
+          "name": "芙蓉総合リース",
+          "price": 4261.0,
+          "investment_score": 37,
+          "tenbagger_score": 19,
+          "risk_score": 70,
+          "type": "継続観察"
+        },
+        {
+          "code": "8334",
+          "name": "群馬銀行",
+          "price": 2317.5,
+          "investment_score": 15,
+          "tenbagger_score": 5,
+          "risk_score": 22,
+          "type": "継続観察"
+        },
+        {
+          "code": "526A",
+          "name": "ＪＰＸスタートアップ急成長１００ＥＴＦ",
+          "price": 2208.0,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8912",
+          "name": "エリアクエスト",
+          "price": 162.0,
+          "investment_score": 36,
+          "tenbagger_score": 43,
+          "risk_score": 51,
+          "type": "継続観察"
+        },
+        {
+          "code": "1885",
+          "name": "東亜建設工業",
+          "price": 2580.0,
+          "investment_score": 44,
+          "tenbagger_score": 40,
+          "risk_score": 0,
+          "type": "変身型"
+        },
+        {
+          "code": "6706",
+          "name": "電気興業",
+          "price": 3775.0,
+          "investment_score": 44,
+          "tenbagger_score": 41,
+          "risk_score": 22,
+          "type": "成長初動型"
+        },
+        {
+          "code": "4680",
+          "name": "ラウンドワン",
+          "price": 1486.0,
+          "investment_score": 34,
+          "tenbagger_score": 25,
+          "risk_score": 36,
+          "type": "継続観察"
+        },
+        {
+          "code": "3048",
+          "name": "ビックカメラ",
+          "price": 1694.0,
+          "investment_score": 33,
+          "tenbagger_score": 35,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "5942",
+          "name": "日本フイルコン",
+          "price": 662.0,
+          "investment_score": 33,
+          "tenbagger_score": 28,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "4275",
+          "name": "カーリット",
+          "price": 1784.0,
+          "investment_score": 29,
+          "tenbagger_score": 26,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "2523",
+          "name": "ＭＡＸＩＳトピックス（除く金融）上場投信",
+          "price": 3174.0,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "6923",
+          "name": "スタンレー電気",
+          "price": 3253.0,
+          "investment_score": 47,
+          "tenbagger_score": 43,
+          "risk_score": 15,
+          "type": "継続観察"
+        },
+        {
+          "code": "9621",
+          "name": "建設技術研究所",
+          "price": 3160.0,
+          "investment_score": 35,
+          "tenbagger_score": 27,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "3038",
+          "name": "神戸物産",
+          "price": 2735.0,
+          "investment_score": 26,
+          "tenbagger_score": 22,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "9110",
+          "name": "ＮＳユナイテッド海運",
+          "price": 10570.0,
+          "investment_score": 53,
+          "tenbagger_score": 29,
+          "risk_score": 0,
+          "type": "成長初動型"
+        },
+        {
+          "code": "2217",
+          "name": "モロゾフ",
+          "price": 1433.0,
+          "investment_score": 32,
+          "tenbagger_score": 30,
+          "risk_score": 20,
+          "type": "継続観察"
+        },
+        {
+          "code": "1593",
+          "name": "ＭＡＸＩＳ　ＪＰＸ日経インデックス４００上場投信",
+          "price": 37130.0,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "6731",
+          "name": "ピクセラ",
+          "price": 51.0,
+          "investment_score": 14,
+          "tenbagger_score": 12,
+          "risk_score": 47,
+          "type": "継続観察"
+        },
+        {
+          "code": "6363",
+          "name": "酉島製作所",
+          "price": 2561.0,
+          "investment_score": 46,
+          "tenbagger_score": 36,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "7504",
+          "name": "高速",
+          "price": 5790.0,
+          "investment_score": 42,
+          "tenbagger_score": 23,
+          "risk_score": 12,
+          "type": "成長初動型"
+        },
+        {
+          "code": "3476",
+          "name": "投資法人みらい",
+          "price": 40500.0,
+          "investment_score": 20,
+          "tenbagger_score": 23,
+          "risk_score": 48,
+          "type": "継続観察"
+        },
+        {
+          "code": "7211",
+          "name": "三菱自動車工業",
+          "price": 310.70001220703125,
+          "investment_score": 36,
+          "tenbagger_score": 11,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "7952",
+          "name": "河合楽器製作所",
+          "price": 2710.0,
+          "investment_score": 42,
+          "tenbagger_score": 21,
+          "risk_score": 22,
+          "type": "継続観察"
+        },
+        {
+          "code": "2438",
+          "name": "アスカネット",
+          "price": 284.0,
+          "investment_score": 40,
+          "tenbagger_score": 40,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "4704",
+          "name": "トレンドマイクロ",
+          "price": 8226.0,
+          "investment_score": 42,
+          "tenbagger_score": 39,
+          "risk_score": 20,
+          "type": "継続観察"
+        },
+        {
+          "code": "1482",
+          "name": "ｉシェアーズ・コア　米国債７－１０年　ＥＴＦ（為替ヘッジあり）",
+          "price": 1498.0,
+          "investment_score": 14,
+          "tenbagger_score": 5,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "4586",
+          "name": "メドレックス",
+          "price": 132.0,
+          "investment_score": 19,
+          "tenbagger_score": 22,
+          "risk_score": 54,
+          "type": "継続観察"
+        },
+        {
+          "code": "2649",
+          "name": "ｉシェアーズ　米国政府系機関ジニーメイＭＢＳ　ＥＴＦ（為替ヘッジあり）",
+          "price": 564.0999755859375,
+          "investment_score": 17,
+          "tenbagger_score": 9,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "2042",
+          "name": "ＮＥＸＴ　ＮＯＴＥＳ　東証グロース市場２５０　ＥＴＮ",
+          "price": 7139.0,
+          "investment_score": 14,
+          "tenbagger_score": 3,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8929",
+          "name": "青山財産ネットワークス",
+          "price": 1179.0,
+          "investment_score": 34,
+          "tenbagger_score": 38,
+          "risk_score": 30,
+          "type": "継続観察"
+        },
+        {
+          "code": "94346",
+          "name": "ソフトバンク第２回社債型種類株式",
+          "price": 7428.0,
+          "investment_score": 32,
+          "tenbagger_score": 29,
+          "risk_score": 23,
+          "type": "継続観察"
+        },
+        {
+          "code": "3962",
+          "name": "チェンジホールディングス",
+          "price": 720.0,
+          "investment_score": 39,
+          "tenbagger_score": 29,
+          "risk_score": 60,
+          "type": "継続観察"
+        },
+        {
+          "code": "8566",
+          "name": "リコーリース",
+          "price": 6510.0,
+          "investment_score": 12,
+          "tenbagger_score": 7,
+          "risk_score": 55,
+          "type": "継続観察"
+        },
+        {
+          "code": "5949",
+          "name": "ユニプレス",
+          "price": 1292.0,
+          "investment_score": 33,
+          "tenbagger_score": 36,
+          "risk_score": 15,
+          "type": "変身型"
+        },
+        {
+          "code": "1626",
+          "name": "ＮＥＸＴ　ＦＵＮＤＳ　情報通信・サービスその他（ＴＯＰＩＸ－１７）上場投信",
+          "price": 49590.0,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "3624",
+          "name": "アクセルマーク",
+          "price": 196.0,
+          "investment_score": 14,
+          "tenbagger_score": 8,
+          "risk_score": 39,
+          "type": "継続観察"
+        },
+        {
+          "code": "4563",
+          "name": "アンジェス",
+          "price": 27.0,
+          "investment_score": 32,
+          "tenbagger_score": 34,
+          "risk_score": 58,
+          "type": "変身型"
+        },
+        {
+          "code": "25935",
+          "name": "伊藤園第１種優先株式",
+          "price": 1853.0,
+          "investment_score": 36,
+          "tenbagger_score": 24,
+          "risk_score": 8,
+          "type": "継続観察"
+        },
+        {
+          "code": "2566",
+          "name": "上場インデックスファンド日経ＥＳＧリート",
+          "price": 994.0,
+          "investment_score": 14,
+          "tenbagger_score": 5,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "1560",
+          "name": "ＮＥＸＴ　ＦＵＮＤＳ　ＦＴＳＥブルサ・マレーシアＫＬＣＩ連動型上場投信",
+          "price": 5593.0,
+          "investment_score": 18,
+          "tenbagger_score": 10,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "8964",
+          "name": "三井不動産商業ファンド投資法人",
+          "price": 73400.0,
+          "investment_score": 22,
+          "tenbagger_score": 15,
+          "risk_score": 36,
+          "type": "継続観察"
+        },
+        {
+          "code": "3591",
+          "name": "ワコールホールディングス",
+          "price": 3617.0,
+          "investment_score": 50,
+          "tenbagger_score": 36,
+          "risk_score": 8,
+          "type": "継続観察"
+        },
+        {
+          "code": "7012",
+          "name": "川崎重工業",
+          "price": 2047.0,
+          "investment_score": 34,
+          "tenbagger_score": 18,
+          "risk_score": 40,
+          "type": "継続観察"
+        },
+        {
+          "code": "6594",
+          "name": "ニデック",
+          "price": 2179.0,
+          "investment_score": 18,
+          "tenbagger_score": 12,
+          "risk_score": 56,
+          "type": "継続観察"
+        },
+        {
+          "code": "2471",
+          "name": "エスプール",
+          "price": 213.0,
+          "investment_score": 25,
+          "tenbagger_score": 29,
+          "risk_score": 73,
+          "type": "継続観察"
+        },
+        {
+          "code": "1446",
+          "name": "キャンディル",
+          "price": 546.0,
+          "investment_score": 31,
+          "tenbagger_score": 29,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "2579",
+          "name": "コカ・コーラ　ボトラーズジャパンホールディングス",
+          "price": 4165.0,
+          "investment_score": 20,
+          "tenbagger_score": 17,
+          "risk_score": 56,
+          "type": "継続観察"
+        },
+        {
+          "code": "4345",
+          "name": "シーティーエス",
+          "price": 854.0,
+          "investment_score": 33,
+          "tenbagger_score": 32,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "2248",
+          "name": "ｉＦｒｅｅＥＴＦ　Ｓ＆Ｐ５００（為替ヘッジあり）",
+          "price": 2623.0,
+          "investment_score": 16,
+          "tenbagger_score": 8,
+          "risk_score": 0,
+          "type": "継続観察"
+        },
+        {
+          "code": "6926",
+          "name": "岡谷電機産業",
+          "price": 175.0,
+          "investment_score": 28,
+          "tenbagger_score": 20,
+          "risk_score": 40,
+          "type": "成長初動型"
+        }
+      ],
+      "outcomes": {}
     }
   ]
 }
